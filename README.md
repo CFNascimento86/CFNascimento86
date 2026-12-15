@@ -4,7 +4,7 @@
 
 📍 Matão, SP, Brasil · [LinkedIn](https://www.linkedin.com/in/cristiano-nascimento86/)
 
-Conecto o chão de fábrica à camada analítica: da instrumentação, automação e redes industriais até pipelines de dados em nuvem. Minha trajetória passa por elétrica, instrumentação e automação industrial — e hoje se concentra em transformar dados de processo em informação confiável para decisão.
+Conecto o chão de fábrica à camada analítica: da instrumentação, automação e redes industriais até pipelines de dados em nuvem. Minha trajetória passa por elétrica, instrumentação e automação industrial. E hoje se concentra em transformar dados de processo em informação confiável para decisão.
 
 ## O que eu faço
 
