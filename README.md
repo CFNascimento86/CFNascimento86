@@ -1,6 +1,6 @@
 # Cristiano Nascimento
 
-**Engenheiro de Dados Industrial | Indústria 4.0 | Integração OT/IT**
+**Engenheiro de Dados Industrial | Indústria 4.0 | Integração OT/IT | Automação | Instrumentação**
 
 📍 Matão, SP, Brasil · [LinkedIn](https://www.linkedin.com/in/cristiano-nascimento86/)
 
